@@ -48,10 +48,10 @@
 ```
 # How to Install RVGPU
 
-The install instructions described here are tested on Ubuntu 24.04 LTS AMD64.
-However you can try it with different Linux distros with Wayland display
-server. Assuming, you have a clean Ubuntu 24.04 installed, perform the
-following steps.  
+The install instructions described here are tested on Ubuntu 24.04 LTS on
+AMD64. RVGPU can also be built from source and run on ARM64. You can also try
+different Linux distros with a Wayland display server. Assuming you have a
+clean Ubuntu 24.04 installation, perform the following steps.
 You have two options for installing RVGPU: either build from source code ([Building from Source](#building-from-source)) or install from a binary ([Binary-only Install](#binary-only-install)).
 
 ## Building from Source
